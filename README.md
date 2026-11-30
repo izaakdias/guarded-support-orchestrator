@@ -1,5 +1,7 @@
 # Guarded Support Orchestrator
 
+[![ci](https://github.com/izaakdias/guarded-support-orchestrator/actions/workflows/ci.yml/badge.svg)](https://github.com/izaakdias/guarded-support-orchestrator/actions/workflows/ci.yml)
+
 Open-source reference implementation for grounded support inference with retrieval, fail-closed policy enforcement, audit replay and optional model adaptation.
 
 This project is a generic, public-safe evolution of a support-agent orchestration module. It intentionally contains no private company code, endpoints, credentials, customer data or internal playbook.
