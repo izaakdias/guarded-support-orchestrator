@@ -1,0 +1,10 @@
+# Versions validated on the local Apple Silicon / Python 3.14 environment.
+torch==2.14.0
+transformers==5.16.1
+datasets==5.0.1
+accelerate==1.14.0
+peft==0.20.0
+scikit-learn==1.9.0
+sentencepiece==0.2.1
+# Install only on compatible CUDA hosts when using --quantized.
+# bitsandbytes>=0.49

@@ -1,0 +1,43 @@
+{
+  "name": "guarded-support-orchestrator",
+  "version": "0.1.0",
+  "description": "Open-source reference implementation for grounded support inference with fail-closed guards.",
+  "private": false,
+  "license": "MIT",
+  "main": "src/index.js",
+  "engines": {
+    "node": ">=20.19.0"
+  },
+  "scripts": {
+    "start": "node src/index.js",
+    "dev": "node --watch src/index.js",
+    "check": "find src evaluation -name '*.js' -print -exec node --check {} \\;",
+    "test": "node --test $(find src -name '*.test.js' -print)",
+    "eval": "node evaluation/run-evaluation.js",
+    "eval:extended": "node evaluation/run-evaluation.js --fixtures ml/support-intent-risk/case_catalog.json",
+    "eval:shadow": "node evaluation/run-shadow-comparison.js --fixtures ml/support-intent-risk/case_catalog.json",
+    "hackerrank:dataset": "node hackerrank/scripts/generate_dataset.js",
+    "hackerrank:agent": "node hackerrank/agent/main.js",
+    "hackerrank:eval": "node hackerrank/evaluation/evaluate.js",
+    "hackerrank:practice": "node hackerrank/run-practice.js",
+    "hackerrank:test": "node --test hackerrank/agent/*.test.js",
+    "hackerrank:check": "find hackerrank -name '*.js' -print -exec node --check {} +",
+    "ml:dataset": "python3 ml/support-intent-risk/generate_dataset.py",
+    "ml:validate": "python3 ml/support-intent-risk/validate_dataset.py",
+    "ml:train": "python3 ml/support-intent-risk/train_lora.py",
+    "ml:evaluate": "python3 ml/support-intent-risk/evaluate.py",
+    "ml:setup:t7": "bash scripts/setup-t7-ml.sh",
+    "ml:dataset:t7": "bash scripts/run-ml-t7.sh dataset",
+    "ml:validate:t7": "bash scripts/run-ml-t7.sh validate",
+    "ml:redact:t7": "bash scripts/run-ml-t7.sh redact",
+    "ml:train:t7": "bash scripts/run-ml-t7.sh train",
+    "ml:evaluate:t7": "bash scripts/run-ml-t7.sh evaluate",
+    "ml:serve:t7": "bash scripts/run-shadow-t7.sh"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "dotenv": "^17.2.2",
+    "express": "^5.1.0",
+    "helmet": "^8.1.0"
+  }
+}

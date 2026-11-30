@@ -1,0 +1,18 @@
+node_modules/
+.env
+.data/
+evaluation/reports/latest.json
+evaluation/reports/shadow-latest.json
+hackerrank/data/tickets/gold.csv
+hackerrank/data/tickets/output.csv
+hackerrank/evaluation/reports/latest.json
+ml/support-intent-risk/data/
+ml/support-intent-risk/artifacts/
+ml/support-intent-risk/.cache/
+__pycache__/
+.DS_Store
+
+# Personal event-prep notes (kept local)
+hackerrank/docs/INTERVIEW.md
+hackerrank/docs/hackerrank-orchestrate-defense-guide.md
+hackerrank/docs/hackerrank-orchestrate-defense-guide.docx
